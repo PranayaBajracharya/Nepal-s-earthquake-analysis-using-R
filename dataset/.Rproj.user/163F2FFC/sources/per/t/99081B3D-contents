@@ -1,0 +1,2 @@
+d<-read.csv("nepal_earthquakes_2015_2025.csv")
+d
